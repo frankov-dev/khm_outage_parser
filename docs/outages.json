@@ -1,8 +1,9 @@
 {
   "source": "https://hoe.com.ua/page/pogodinni-vidkljuchennja",
-  "last_updated": "2026-11-28T20:31:56.565403+02:00",
-  "schedule_hash": "25f66142095fdd3d",
+  "last_updated": "2026-11-29T00:45:12.100954+02:00",
+  "schedule_hash": "0b1582dd7adedec9",
   "available_dates": [
+    "2026-11-29",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
@@ -14,6 +15,213 @@
     "2026-11-20"
   ],
   "schedules": {
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "operational_message": "За розпорядженням НЕК «Укренерго» 29.11.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ).",
+      "queues": {
+        "1.1": {
+          "intervals": [
+            {
+              "start": "10:00",
+              "end": "13:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "1.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "09:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "2.1": {
+          "intervals": [
+            {
+              "start": "09:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "2.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "09:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "3.1": {
+          "intervals": [
+            {
+              "start": "09:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "3.2": {
+          "intervals": [
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 4.0
+        },
+        "4.1": {
+          "intervals": [
+            {
+              "start": "13:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 5.0
+        },
+        "4.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "09:00",
+              "type": "base"
+            },
+            {
+              "start": "13:00",
+              "end": "17:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "5.1": {
+          "intervals": [
+            {
+              "start": "10:00",
+              "end": "13:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "5.2": {
+          "intervals": [
+            {
+              "start": "14:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "19:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 5.0
+        },
+        "6.1": {
+          "intervals": [
+            {
+              "start": "13:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 5.0
+        },
+        "6.2": {
+          "intervals": [
+            {
+              "start": "09:00",
+              "end": "13:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "19:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        }
+      },
+      "previous_schedules": []
+    },
     "2026-11-28": {
       "date": "2026-11-28",
       "operational_message": "За розпорядженням НЕК «Укренерго» оновлено графік погодинних відключень (ГПВ) на 28 листопада (оновлено з 15:15).\nДодаткові години відсутності електроенергії:",
