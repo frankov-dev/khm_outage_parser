@@ -1,8 +1,9 @@
 {
   "source": "https://hoe.com.ua/page/pogodinni-vidkljuchennja",
-  "last_updated": "2026-12-03T14:22:48.898688+02:00",
-  "schedule_hash": "919c869a70a48251",
+  "last_updated": "2026-12-03T21:59:02.931137+02:00",
+  "schedule_hash": "4f061bbe69b6aaf3",
   "available_dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -15,10 +16,216 @@
     "2026-11-24",
     "2026-11-23",
     "2026-11-22",
-    "2026-11-21",
-    "2026-11-20"
+    "2026-11-21"
   ],
   "schedules": {
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "operational_message": "За розпорядженням НЕК «Укренерго» 04.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ).",
+      "queues": {
+        "1.1": {
+          "intervals": [
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "19:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "1.2": {
+          "intervals": [
+            {
+              "start": "13:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 5.0
+        },
+        "2.1": {
+          "intervals": [
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 6.0
+        },
+        "2.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "08:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "21:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "3.1": {
+          "intervals": [
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "19:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "3.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "09:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "19:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "4.1": {
+          "intervals": [
+            {
+              "start": "09:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "19:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "4.2": {
+          "intervals": [
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "5.1": {
+          "intervals": [
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "19:00",
+              "end": "21:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 6.0
+        },
+        "5.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "08:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "16:00",
+              "type": "base"
+            },
+            {
+              "start": "19:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "6.1": {
+          "intervals": [
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "6.2": {
+          "intervals": [
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "16:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        }
+      },
+      "previous_schedules": []
+    },
     "2026-12-03": {
       "date": "2026-12-03",
       "operational_message": "За розпорядженням НЕК «Укренерго» 03.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ).",
@@ -5633,218 +5840,6 @@
             }
           ],
           "total_hours_off": 9.0
-        }
-      },
-      "previous_schedules": []
-    },
-    "2026-11-20": {
-      "date": "2026-11-20",
-      "operational_message": "За розпорядженням НЕК «Укренерго» знову оновлено графік погодинних відключень (ГПВ) на 20 листопада (оновлено з 10:30).",
-      "queues": {
-        "1.1": {
-          "intervals": [
-            {
-              "start": "10:30",
-              "end": "15:00",
-              "type": "base"
-            },
-            {
-              "start": "20:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 8.5
-        },
-        "1.2": {
-          "intervals": [
-            {
-              "start": "10:30",
-              "end": "15:00",
-              "type": "base"
-            },
-            {
-              "start": "19:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.5
-        },
-        "2.1": {
-          "intervals": [
-            {
-              "start": "13:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "19:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "2.2": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "15:00",
-              "type": "base"
-            },
-            {
-              "start": "19:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "3.1": {
-          "intervals": [
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "type": "base"
-            },
-            {
-              "start": "22:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 6.0
-        },
-        "3.2": {
-          "intervals": [
-            {
-              "start": "15:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "19:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 5.0
-        },
-        "4.1": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "15:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "type": "base"
-            },
-            {
-              "start": "22:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "4.2": {
-          "intervals": [
-            {
-              "start": "10:00",
-              "end": "13:00",
-              "type": "base"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "5.1": {
-          "intervals": [
-            {
-              "start": "09:30",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "19:00",
-              "type": "base"
-            },
-            {
-              "start": "22:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 5.5
-        },
-        "5.2": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "15:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "19:00",
-              "type": "base"
-            },
-            {
-              "start": "22:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 8.0
-        },
-        "6.1": {
-          "intervals": [
-            {
-              "start": "07:30",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "15:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "19:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 8.5
-        },
-        "6.2": {
-          "intervals": [
-            {
-              "start": "07:30",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "15:00",
-              "end": "19:00",
-              "type": "base"
-            },
-            {
-              "start": "22:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.5
         }
       },
       "previous_schedules": []
