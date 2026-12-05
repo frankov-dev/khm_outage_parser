@@ -1,11 +1,11 @@
 {
   "source": "https://hoe.com.ua/page/pogodinni-vidkljuchennja",
-  "last_updated": "2026-12-04T21:14:10.651450+02:00",
+  "last_updated": "2026-12-05T03:54:28.489652+02:00",
   "schedule_hash": "1b7370b1d6fda59a",
   "latest_date": "2026-12-05",
-  "today_date": "2026-12-04",
-  "tomorrow_date": "2026-12-05",
-  "has_tomorrow": true,
+  "today_date": "2026-12-05",
+  "tomorrow_date": null,
+  "has_tomorrow": false,
   "available_dates": [
     "2026-12-05",
     "2026-12-04",
