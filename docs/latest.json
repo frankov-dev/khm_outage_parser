@@ -1,14 +1,74 @@
 {
   "source": "https://hoe.com.ua/page/pogodinni-vidkljuchennja",
-  "last_updated": "2026-12-14T15:53:33.592366+02:00",
-  "schedule_hash": "ca8bbc96f624f402",
-  "date": "2026-12-14",
-  "operational_message": "За розпорядженням НЕК «Укренерго» 14.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ) (оновлення, 11:40).",
+  "last_updated": "2026-12-15T13:20:42.268209+02:00",
+  "schedule_hash": "b450cc79fd702fd4",
+  "date": "2026-12-15",
+  "operational_message": "За розпорядженням НЕК «Укренерго» 15.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ) (оновлення, 08:50).",
   "queues": {
     "1.1": {
       "intervals": [
         {
-          "start": "11:00",
+          "start": "01:00",
+          "end": "04:00",
+          "type": "base"
+        },
+        {
+          "start": "06:00",
+          "end": "10:00",
+          "type": "base"
+        },
+        {
+          "start": "14:00",
+          "end": "18:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 11.0
+    },
+    "1.2": {
+      "intervals": [
+        {
+          "start": "01:00",
+          "end": "04:00",
+          "type": "base"
+        },
+        {
+          "start": "06:00",
+          "end": "10:00",
+          "type": "base"
+        },
+        {
+          "start": "14:00",
+          "end": "18:00",
+          "type": "base"
+        },
+        {
+          "start": "21:00",
+          "end": "24:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 14.0
+    },
+    "2.1": {
+      "intervals": [
+        {
+          "start": "00:00",
+          "end": "03:00",
+          "type": "base"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "type": "base"
+        },
+        {
+          "start": "09:00",
+          "end": "10:00",
+          "type": "base"
+        },
+        {
+          "start": "12:00",
           "end": "15:00",
           "type": "base"
         },
@@ -18,13 +78,63 @@
           "type": "base"
         }
       ],
-      "total_hours_off": 8.0
+      "total_hours_off": 12.0
     },
-    "1.2": {
+    "2.2": {
       "intervals": [
         {
-          "start": "11:00",
+          "start": "00:00",
+          "end": "02:00",
+          "type": "base"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "type": "base"
+        },
+        {
+          "start": "10:00",
           "end": "14:00",
+          "type": "base"
+        },
+        {
+          "start": "17:00",
+          "end": "22:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 12.0
+    },
+    "3.1": {
+      "intervals": [
+        {
+          "start": "02:00",
+          "end": "05:30",
+          "type": "base"
+        },
+        {
+          "start": "10:00",
+          "end": "14:00",
+          "type": "base"
+        },
+        {
+          "start": "17:00",
+          "end": "22:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 12.5
+    },
+    "3.2": {
+      "intervals": [
+        {
+          "start": "02:00",
+          "end": "05:30",
+          "type": "base"
+        },
+        {
+          "start": "10:00",
+          "end": "15:00",
           "type": "base"
         },
         {
@@ -33,77 +143,127 @@
           "type": "base"
         }
       ],
-      "total_hours_off": 7.0
-    },
-    "2.1": {
-      "intervals": [
-        {
-          "start": "11:00",
-          "end": "14:00",
-          "type": "base"
-        },
-        {
-          "start": "17:00",
-          "end": "21:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 7.0
-    },
-    "2.2": {
-      "intervals": [
-        {
-          "start": "09:00",
-          "end": "14:00",
-          "type": "base"
-        },
-        {
-          "start": "16:00",
-          "end": "21:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 10.0
-    },
-    "3.1": {
-      "intervals": [
-        {
-          "start": "13:00",
-          "end": "18:00",
-          "type": "base"
-        },
-        {
-          "start": "21:00",
-          "end": "24:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 8.0
-    },
-    "3.2": {
-      "intervals": [
-        {
-          "start": "08:00",
-          "end": "13:00",
-          "type": "base"
-        },
-        {
-          "start": "15:00",
-          "end": "19:00",
-          "type": "base"
-        },
-        {
-          "start": "21:00",
-          "end": "24:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 12.0
+      "total_hours_off": 12.5
     },
     "4.1": {
       "intervals": [
         {
-          "start": "09:00",
+          "start": "00:00",
+          "end": "00:30",
+          "type": "base"
+        },
+        {
+          "start": "12:00",
+          "end": "17:00",
+          "type": "base"
+        },
+        {
+          "start": "22:00",
+          "end": "24:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 7.5
+    },
+    "4.2": {
+      "intervals": [
+        {
+          "start": "00:00",
+          "end": "02:00",
+          "type": "base"
+        },
+        {
+          "start": "12:00",
+          "end": "17:00",
+          "type": "base"
+        },
+        {
+          "start": "20:00",
+          "end": "24:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 11.0
+    },
+    "5.1": {
+      "intervals": [
+        {
+          "start": "00:00",
+          "end": "01:00",
+          "type": "base"
+        },
+        {
+          "start": "03:00",
+          "end": "06:00",
+          "type": "base"
+        },
+        {
+          "start": "08:00",
+          "end": "12:00",
+          "type": "base"
+        },
+        {
+          "start": "15:00",
+          "end": "18:00",
+          "type": "base"
+        },
+        {
+          "start": "22:00",
+          "end": "24:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 13.0
+    },
+    "5.2": {
+      "intervals": [
+        {
+          "start": "00:00",
+          "end": "01:00",
+          "type": "base"
+        },
+        {
+          "start": "03:00",
+          "end": "06:00",
+          "type": "base"
+        },
+        {
+          "start": "08:00",
+          "end": "12:00",
+          "type": "base"
+        },
+        {
+          "start": "15:00",
+          "end": "20:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 13.0
+    },
+    "6.1": {
+      "intervals": [
+        {
+          "start": "00:00",
+          "end": "03:00",
+          "type": "base"
+        },
+        {
+          "start": "06:00",
+          "end": "10:00",
+          "type": "base"
+        },
+        {
+          "start": "14:00",
+          "end": "20:00",
+          "type": "base"
+        }
+      ],
+      "total_hours_off": 13.0
+    },
+    "6.2": {
+      "intervals": [
+        {
+          "start": "10:00",
           "end": "14:00",
           "type": "base"
         },
@@ -113,135 +273,45 @@
           "type": "base"
         }
       ],
-      "total_hours_off": 8.0
-    },
-    "4.2": {
-      "intervals": [
-        {
-          "start": "11:00",
-          "end": "16:00",
-          "type": "base"
-        },
-        {
-          "start": "18:00",
-          "end": "20:00",
-          "type": "base"
-        }
-      ],
       "total_hours_off": 7.0
-    },
-    "5.1": {
-      "intervals": [
-        {
-          "start": "14:00",
-          "end": "18:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 4.0
-    },
-    "5.2": {
-      "intervals": [
-        {
-          "start": "14:00",
-          "end": "17:00",
-          "type": "base"
-        },
-        {
-          "start": "21:00",
-          "end": "24:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 6.0
-    },
-    "6.1": {
-      "intervals": [
-        {
-          "start": "14:00",
-          "end": "18:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 4.0
-    },
-    "6.2": {
-      "intervals": [
-        {
-          "start": "14:00",
-          "end": "18:00",
-          "type": "base"
-        }
-      ],
-      "total_hours_off": 4.0
     }
   },
   "previous_schedules": [
     {
-      "operational_message": "За розпорядженням НЕК «Укренерго» 14.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ) (оновлення, 08:40).",
+      "operational_message": "За розпорядженням НЕК «Укренерго» 15.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ) (оновлення, 23:50).",
       "queues": {
         "1.1": {
           "intervals": [
             {
-              "start": "11:00",
-              "end": "14:00",
+              "start": "01:00",
+              "end": "04:00",
               "type": "base"
             },
             {
-              "start": "18:00",
-              "end": "22:00",
+              "start": "06:00",
+              "end": "10:00",
+              "type": "base"
+            },
+            {
+              "start": "14:00",
+              "end": "18:00",
               "type": "base"
             }
           ],
-          "total_hours_off": 7.0
+          "total_hours_off": 11.0
         },
         "1.2": {
           "intervals": [
             {
-              "start": "11:00",
-              "end": "14:00",
+              "start": "01:00",
+              "end": "04:00",
               "type": "base"
             },
             {
-              "start": "18:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "2.1": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "14:00",
+              "start": "06:00",
+              "end": "10:00",
               "type": "base"
             },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "2.2": {
-          "intervals": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "3.1": {
-          "intervals": [
             {
               "start": "14:00",
               "end": "18:00",
@@ -253,9 +323,379 @@
               "type": "base"
             }
           ],
-          "total_hours_off": 7.0
+          "total_hours_off": 14.0
+        },
+        "2.1": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "03:00",
+              "type": "base"
+            },
+            {
+              "start": "06:00",
+              "end": "10:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "15:00",
+              "type": "base"
+            },
+            {
+              "start": "18:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 14.0
+        },
+        "2.2": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "03:00",
+              "type": "base"
+            },
+            {
+              "start": "06:00",
+              "end": "08:00",
+              "type": "base"
+            },
+            {
+              "start": "10:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "17:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 14.0
+        },
+        "3.1": {
+          "intervals": [
+            {
+              "start": "02:00",
+              "end": "06:00",
+              "type": "base"
+            },
+            {
+              "start": "10:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "17:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
         },
         "3.2": {
+          "intervals": [
+            {
+              "start": "02:00",
+              "end": "06:00",
+              "type": "base"
+            },
+            {
+              "start": "10:00",
+              "end": "15:00",
+              "type": "base"
+            },
+            {
+              "start": "18:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
+        },
+        "4.1": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "02:00",
+              "type": "base"
+            },
+            {
+              "start": "04:00",
+              "end": "08:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "17:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
+        },
+        "4.2": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "02:00",
+              "type": "base"
+            },
+            {
+              "start": "04:00",
+              "end": "08:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "17:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 15.0
+        },
+        "5.1": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "01:00",
+              "type": "base"
+            },
+            {
+              "start": "03:00",
+              "end": "06:00",
+              "type": "base"
+            },
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
+        },
+        "5.2": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "01:00",
+              "type": "base"
+            },
+            {
+              "start": "03:00",
+              "end": "06:00",
+              "type": "base"
+            },
+            {
+              "start": "08:00",
+              "end": "12:00",
+              "type": "base"
+            },
+            {
+              "start": "15:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
+        },
+        "6.1": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "03:00",
+              "type": "base"
+            },
+            {
+              "start": "06:00",
+              "end": "10:00",
+              "type": "base"
+            },
+            {
+              "start": "14:00",
+              "end": "20:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 13.0
+        },
+        "6.2": {
+          "intervals": [
+            {
+              "start": "03:00",
+              "end": "06:00",
+              "type": "base"
+            },
+            {
+              "start": "10:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "18:00",
+              "end": "21:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 10.0
+        }
+      }
+    },
+    {
+      "operational_message": "За розпорядженням НЕК «Укренерго» 15.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ).",
+      "queues": {
+        "1.1": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "10:00",
+              "type": "base"
+            },
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 8.0
+        },
+        "1.2": {
+          "intervals": [
+            {
+              "start": "06:00",
+              "end": "10:00",
+              "type": "base"
+            },
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "type": "base"
+            },
+            {
+              "start": "21:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 11.0
+        },
+        "2.1": {
+          "intervals": [
+            {
+              "start": "00:00",
+              "end": "03:00",
+              "type": "base"
+            },
+            {
+              "start": "12:00",
+              "end": "15:00",
+              "type": "base"
+            },
+            {
+              "start": "18:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 10.0
+        },
+        "2.2": {
+          "intervals": [
+            {
+              "start": "10:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "17:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "3.1": {
+          "intervals": [
+            {
+              "start": "10:00",
+              "end": "14:00",
+              "type": "base"
+            },
+            {
+              "start": "17:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "3.2": {
+          "intervals": [
+            {
+              "start": "10:00",
+              "end": "15:00",
+              "type": "base"
+            },
+            {
+              "start": "18:00",
+              "end": "22:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "4.1": {
+          "intervals": [
+            {
+              "start": "12:00",
+              "end": "17:00",
+              "type": "base"
+            },
+            {
+              "start": "22:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 7.0
+        },
+        "4.2": {
+          "intervals": [
+            {
+              "start": "12:00",
+              "end": "17:00",
+              "type": "base"
+            },
+            {
+              "start": "20:00",
+              "end": "24:00",
+              "type": "base"
+            }
+          ],
+          "total_hours_off": 9.0
+        },
+        "5.1": {
           "intervals": [
             {
               "start": "08:00",
@@ -263,78 +703,28 @@
               "type": "base"
             },
             {
-              "start": "14:00",
+              "start": "15:00",
               "end": "18:00",
               "type": "base"
             },
             {
-              "start": "21:00",
+              "start": "22:00",
               "end": "24:00",
               "type": "base"
             }
           ],
-          "total_hours_off": 11.0
-        },
-        "4.1": {
-          "intervals": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 8.0
-        },
-        "4.2": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "20:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 5.0
-        },
-        "5.1": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 6.0
+          "total_hours_off": 9.0
         },
         "5.2": {
           "intervals": [
             {
               "start": "08:00",
-              "end": "11:00",
+              "end": "12:00",
               "type": "base"
             },
             {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
+              "start": "15:00",
+              "end": "20:00",
               "type": "base"
             }
           ],
@@ -343,159 +733,19 @@
         "6.1": {
           "intervals": [
             {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "6.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        }
-      }
-    },
-    {
-      "operational_message": "За розпорядженням НЕК «Укренерго» 14.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ) (оновлення, 22:57).\nДодаткові години відсутності електроенергії:",
-      "queues": {
-        "1.1": {
-          "intervals": [
-            {
-              "start": "03:00",
-              "end": "06:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 10.0
-        },
-        "1.2": {
-          "intervals": [
-            {
               "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "2.1": {
-          "intervals": [
-            {
-              "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "2.2": {
-          "intervals": [
-            {
-              "start": "00:00",
-              "end": "03:00",
-              "type": "base"
-            },
-            {
-              "start": "10:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 11.0
-        },
-        "3.1": {
-          "intervals": [
-            {
-              "start": "00:00",
-              "end": "03:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 10.0
-        },
-        "3.2": {
-          "intervals": [
-            {
-              "start": "08:00",
               "end": "10:00",
               "type": "base"
             },
             {
               "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
+              "end": "20:00",
               "type": "base"
             }
           ],
-          "total_hours_off": 9.0
+          "total_hours_off": 10.0
         },
-        "4.1": {
+        "6.2": {
           "intervals": [
             {
               "start": "03:00",
@@ -514,301 +764,6 @@
             }
           ],
           "total_hours_off": 10.0
-        },
-        "4.2": {
-          "intervals": [
-            {
-              "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "20:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "5.1": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 6.0
-        },
-        "5.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "6.1": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "6.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        }
-      }
-    },
-    {
-      "operational_message": "За розпорядженням НЕК «Укренерго» 14.12.2026 р. на Хмельниччині будуть застосовані графіки погодинних відключень (ГПВ).",
-      "queues": {
-        "1.1": {
-          "intervals": [
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "1.2": {
-          "intervals": [
-            {
-              "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "22:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "2.1": {
-          "intervals": [
-            {
-              "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "2.2": {
-          "intervals": [
-            {
-              "start": "10:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "17:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 8.0
-        },
-        "3.1": {
-          "intervals": [
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "3.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "10:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "4.1": {
-          "intervals": [
-            {
-              "start": "10:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "21:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "4.2": {
-          "intervals": [
-            {
-              "start": "06:00",
-              "end": "08:00",
-              "type": "base"
-            },
-            {
-              "start": "11:00",
-              "end": "14:00",
-              "type": "base"
-            },
-            {
-              "start": "18:00",
-              "end": "20:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "5.1": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 6.0
-        },
-        "5.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "17:00",
-              "type": "base"
-            },
-            {
-              "start": "21:00",
-              "end": "24:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 9.0
-        },
-        "6.1": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
-        },
-        "6.2": {
-          "intervals": [
-            {
-              "start": "08:00",
-              "end": "11:00",
-              "type": "base"
-            },
-            {
-              "start": "14:00",
-              "end": "18:00",
-              "type": "base"
-            }
-          ],
-          "total_hours_off": 7.0
         }
       }
     }
